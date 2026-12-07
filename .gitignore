@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Course material (not ours to redistribute)
+*.pdf
+# Fine-tuned BERT weights are too large for git: shipped as a GitHub Release asset
+models/*_distilbert_finetuned/
+models/*.zip
+checkpoints/
+.claude/
+*.egg-info/
